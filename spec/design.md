@@ -30,17 +30,20 @@ The power is structured as a **knowledge-only power** — it contains no MCP ser
 
 ```
 github-cli-power/
+├── plugin.json                     # Power manifest (Agent Plugins spec)
 ├── power.md                        # Entry point: overview, routing, prerequisites
-├── steering/
-│   └── gh-cli-patterns.md          # Cross-cutting CLI conventions
+├── dev.kiro/
+│   └── steering/
+│       └── gh-cli-patterns.md      # Cross-cutting CLI conventions
 ├── skills/
-│   ├── issues/issues.md            # Issue management
-│   ├── pull-requests/pull-requests.md  # PR lifecycle
-│   ├── repos/repos.md             # Repository management
-│   ├── releases/releases.md       # Release management
-│   └── actions/actions.md         # GitHub Actions workflows
+│   ├── issues/SKILL.md             # Issue management
+│   ├── pull-requests/SKILL.md      # PR lifecycle
+│   ├── repos/SKILL.md             # Repository management
+│   ├── releases/SKILL.md          # Release management
+│   └── actions/SKILL.md           # GitHub Actions workflows
 ├── spec/
 │   └── design.md                  # This file
+├── CHANGELOG.md
 └── README.md
 ```
 

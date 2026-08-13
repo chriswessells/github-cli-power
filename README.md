@@ -16,18 +16,22 @@ Most GitHub powers rely on an MCP server process. This one takes a simpler appro
 
 | Path | Description |
 |------|-------------|
+| `plugin.json` | Power manifest (Agent Plugins spec) |
 | `power.md` | Entry point — overview, routing guide, quick reference |
-| `steering/gh-cli-patterns.md` | General CLI conventions (structured output, non-interactive usage, error handling) |
-| `skills/issues/` | Create, search, triage, comment on, and close issues |
-| `skills/pull-requests/` | Create, review, merge PRs; stacked PRs; auto-merge |
-| `skills/repos/` | Create, clone, fork, configure repos; manage secrets and branch protection |
-| `skills/releases/` | Create releases, upload assets, manage drafts and pre-releases |
-| `skills/actions/` | Trigger workflows, watch runs, debug failures, manage artifacts and caches |
+| `dev.kiro/steering/gh-cli-patterns.md` | General CLI conventions (structured output, non-interactive usage, error handling) |
+| `skills/issues/SKILL.md` | Create, search, triage, comment on, and close issues |
+| `skills/pull-requests/SKILL.md` | Create, review, merge PRs; stacked PRs; auto-merge |
+| `skills/repos/SKILL.md` | Create, clone, fork, configure repos; manage secrets and branch protection |
+| `skills/releases/SKILL.md` | Create releases, upload assets, manage drafts and pre-releases |
+| `skills/actions/SKILL.md` | Trigger workflows, watch runs, debug failures, manage artifacts and caches |
 | `spec/design.md` | Architecture and design decisions |
+| `CHANGELOG.md` | Version history |
 
 ## Installation
 
-Copy or symlink this directory into your Kiro powers location, or add it as a workspace power.
+In the Kiro IDE: **Powers panel → Import power from GitHub** → paste `https://github.com/chriswessells/github-cli-power`.
+
+Or import from a local folder if you've cloned the repo.
 
 ## Key Design Principles
 

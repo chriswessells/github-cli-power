@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "github-cli-power",
+  "version": "1.0.0",
+  "description": "Manage GitHub repos, issues, PRs, releases, and Actions using the gh CLI — no MCP server required",
+  "author": {
+    "name": "chriswessells"
+  },
+  "keywords": [
+    "github",
+    "gh",
+    "issues",
+    "pull-requests",
+    "pull-request",
+    "pr",
+    "repos",
+    "repository",
+    "releases",
+    "actions",
+    "workflows",
+    "ci",
+    "cd",
+    "git"
+  ]
+}

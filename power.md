@@ -26,7 +26,7 @@ This power wraps the [GitHub CLI (`gh`)](https://cli.github.com/) to provide str
 
 | File | What It Covers |
 |------|---------------|
-| `gh-cli-patterns.md` | General `gh` CLI conventions, output formatting, error handling, and scripting patterns |
+| `dev.kiro/steering/gh-cli-patterns.md` | General `gh` CLI conventions, output formatting, error handling, and scripting patterns |
 
 ## Routing Guide
 
